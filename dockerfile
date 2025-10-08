@@ -6,7 +6,7 @@ USER root
 
 #Crea el directorio /data (sin o existe) y asigna la propiedad al ausaraio 'node'
 #Esto asegura que n8n tenga acceso de escritura a este directorio
-RUB mkdir -p /data && chown -R node:node /data
+RUN mkdir -p /data && chown -R node:node /data
   
 #Vuelve al usuario 'node', recomendado para ejecutar la aplicación de forma segura
 USER node
